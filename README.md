@@ -3,8 +3,12 @@
 A MiSTer FPGA core for NIX's Pirates hardware (MAME's `nix/pirates.cpp`), built with Quartus
 Prime 17.0.2 Lite for the DE10-nano.
 
-**Status: Released** `releases/Arcade-NixPirates_20261010.rbf` (commit `5852eb1`, default
+**Status: Released** `releases/Arcade-NixPirates_20261212.rbf` (commit `7cdbd53`, default
 fitter seed) boots and plays as well as MAME. These games came from a little-known Spanish developer and the boards are rare/non-existent.
+
+The 20261212 build changes nothing in the core: it carries the current MiSTer framework
+(`sys/`), with `hps_io`'s analog triggers and optional force feedback, the triple-buffered
+`arcade_video` fix and the registered analog audio pins.
 
 ## Games
 
@@ -20,8 +24,8 @@ ROM sets as MAME 0.289.
 
 Needs an SDRAM module.
 
-* Copy `releases/Arcade-NixPirates_20261010.rbf` to `_Arcade/cores/`, renamed
-  `NixPirates_20261010.rbf`.
+* Copy `releases/Arcade-NixPirates_20261212.rbf` to `_Arcade/cores/`, renamed
+  `NixPirates_20261212.rbf`.
 * Copy the `.mra` files and the `_alternatives` folder from `releases/` to `_Arcade/`.
 * Put the MAME ROM sets (`pirates.zip`, `genix.zip`) in `games/mame/`.
 
